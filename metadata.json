@@ -1,0 +1,6 @@
+{
+  "name": "ApexDental - Premium Dental Care",
+  "description": "A world-class dental clinic platform with real-time patient booking and complete admin practice dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
